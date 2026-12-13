@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-pack-cli"
+version = "0.1.0"
+description = "Zero-dependency CLI tool to pack your codebase into a clean, token-counted Markdown prompt for LLMs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "fast4storm"}
+]
+keywords = ["llm", "ai", "cli", "codebase", "context", "prompt"]
+
+[project.scripts]
+context-pack = "context_pack:main"
