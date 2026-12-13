@@ -1,7 +1,7 @@
 # context-pack
 
 [![PyPI version](https://img.shields.io/pypi/v/context-pack-cli.svg)](https://pypi.org/project/context-pack-cli/)
-[![Python versions](https://img.shields.io/pypi/pyversions/context-pack-cli.svg)](https://pypi.org/project/context-pack-cli/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 A zero-dependency Python CLI tool that turns any local repository into a clean, structured, token-counted Markdown file ready to paste into ChatGPT, Claude, Gemini, or Codex.
 
