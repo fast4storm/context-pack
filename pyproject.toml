@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "context-pack-cli"
-version = "0.1.0"
+version = "0.1.1"
 description = "Zero-dependency CLI tool to pack your codebase into a clean, token-counted Markdown prompt for LLMs."
 readme = "README.md"
 requires-python = ">=3.9"
